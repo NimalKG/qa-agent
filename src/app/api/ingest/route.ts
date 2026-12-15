@@ -6,7 +6,7 @@ import {
   getDb,
   verifyUserFromRequest,
 } from "@/lib/firebase";
-import { embedText, generateStarterQuestions } from "@/lib/gemini";
+import { embedText, generateStarterQuestions } from "@/lib/groq";
 import { chunkText, type StoredChunk, type TextChunk } from "@/lib/rag";
 
 interface IngestRequestBody {

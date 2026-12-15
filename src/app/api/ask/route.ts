@@ -10,7 +10,7 @@ import {
   decomposeQueryForCorrectiveRag,
   embedText,
   rewriteFollowUpQuery,
-} from "@/lib/gemini";
+} from "@/lib/groq";
 import {
   hybridRankChunks,
   type ChatMessage,
@@ -26,7 +26,7 @@ interface AskRequestBody {
 }
 
 const TOP_K = 4;
-const CRAG_SIMILARITY_THRESHOLD = 0.55;
+const CRAG_SIMILARITY_THRESHOLD = 0.35;
 
 function parseHistory(raw: unknown): ChatMessage[] {
   if (!Array.isArray(raw)) {

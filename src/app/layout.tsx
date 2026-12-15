@@ -3,9 +3,9 @@ import { AuthProvider } from "@/context/AuthContext";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Notes RAG — Firestore & Gemini",
+  title: "Notes RAG — Firestore & Groq",
   description:
-    "Next.js App Router RAG app powered by Firebase Auth, Cloud Firestore, and Gemini.",
+    "Next.js App Router RAG app powered by Firebase Auth, Cloud Firestore, and Groq.",
 };
 
 const themeInitScript = `

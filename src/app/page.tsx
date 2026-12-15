@@ -564,8 +564,8 @@ export default function HomePage() {
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 Upload a document or paste text to split into ~350-word chunks
-                with 50-word overlap, embed with Gemini, and generate starter
-                questions.
+                with 50-word overlap, embed locally, and generate starter
+                questions with Groq.
               </p>
             </div>
 
